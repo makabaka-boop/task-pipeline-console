@@ -145,6 +145,10 @@ input[type='checkbox']:checked::before { transform: rotate(-45deg) scale(1); }
 .toast.visible { opacity: 1; transform: translate(-50%, 0); }
 .toast.info { background: #30453d; }
 
+@media (min-width: 761px) {
+  body { padding-inline: 28px; }
+}
+
 @media (max-width: 1100px) {
   .topbar { padding: 0 28px; gap: 20px; }
   .brand-block { min-width: 230px; }
